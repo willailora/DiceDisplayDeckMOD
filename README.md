@@ -34,7 +34,8 @@ DisplayDeck の **MOD（別に配る追加の機能）** です。タイルを�
 ### アイコン（1〜6 の目）
 - ダイスのタイルをいくつも並べる人のために、目の違うアイコンを 6 種類入れてあります（`dice-1.png`〜`dice-6.png`）。
 - 既定は 5 の目です。変えるときは、タイルの「アイコン」で「画像を選ぶ…」を押し、MOD のフォルダーから選びます。
-- DisplayDeck 1.6.1 以降（1.6.1 の公開時期は未定。今の版では元の色のまま）では、アイコンの板の色が、テーマの「アイコンの色」（アクセントの色・レインボー・単色）やタイルごとの「アイコンの色」に合わせて変わります（mod.json の `iconTint`）。
+- 1D6（6 面のダイス 1 個）を振ると、アイコンが出た目に変わります（DisplayDeck 1.7 以降）。
+- DisplayDeck 1.7 以降（1.7 の公開時期は未定。今の版では元の色のまま）では、アイコンの板の色が、テーマの「アイコンの色」（アクセントの色・レインボー・単色）やタイルごとの「アイコンの色」に合わせて変わります（mod.json の `iconTint`）。
 
 ### 注意
 - この MOD は、**予告なく使えなくなることがあります**（DisplayDeck の変更などによります）。
@@ -54,7 +55,7 @@ DisplayDeck の MOD は、`mods` フォルダーに入れたフォルダー1つ�
 | `version` | 版 |
 | `command` | 実行するファイル名（`.ps1` か `.exe`）。フォルダーの外は指せません |
 | `icon` | タイルのアイコン（`.png` か `.jpg`、任意。384×384 くらい） |
-| `iconTint` | `true` にすると、アイコン（`.png`）をテーマの「アイコンの色」に合わせて付け替えます（任意。DisplayDeck 1.6.1 以降（1.6.1 の公開時期は未定。今の版では元の色のまま）。角丸の色付きの板に白い記号の絵が向いています） |
+| `iconTint` | `true` にすると、アイコン（`.png`）をテーマの「アイコンの色」に合わせて付け替えます（任意。DisplayDeck 1.7 以降（1.7 の公開時期は未定。今の版では元の色のまま）。角丸の色付きの板に白い記号の絵が向いています） |
 | `hosts` | 通信先の一覧（確認の画面に出ます。通信しないなら `[]`） |
 | `settings` | 設定の欄（3つまで）: `key`・`label`・`label_ja`・`default` |
 | 天気だけ | `intervalMinutes`（15〜360）・`credit`・`credit_ja`・`creditUrl`（https）・`creditShort`（天気の隣に出す短い出典） |
@@ -111,7 +112,8 @@ A **MOD (a separately distributed add-on)** for DisplayDeck. Press the tile to r
 ### Icons (faces 1–6)
 - For people who place several dice tiles, six icons with different faces are included (`dice-1.png` to `dice-6.png`).
 - The default is the 5 face. To change it, press "Choose image…" under the tile's "Icon" and pick one from the MOD folder.
-- In DisplayDeck 1.6.1 or later (its release date is not decided yet; current versions keep the original colors), the color of the icon's plate follows the theme's "Icon color" (accent, rainbow, single color) and the per-tile "Icon color" (`iconTint` in mod.json).
+- When you roll 1D6 (one six-sided die), the icon changes to the face that came up (DisplayDeck 1.7 or later).
+- In DisplayDeck 1.7 or later (its release date is not decided yet; current versions keep the original colors), the color of the icon's plate follows the theme's "Icon color" (accent, rainbow, single color) and the per-tile "Icon color" (`iconTint` in mod.json).
 
 ### Notes
 - This MOD **may stop working at any time without notice** (for example, after a change in DisplayDeck).
@@ -131,7 +133,7 @@ A DisplayDeck MOD is one folder inside `mods`. Put `mod.json` and the file to ru
 | `version` | Version |
 | `command` | File to run (`.ps1` or `.exe`) inside the folder |
 | `icon` | Tile icon (`.png` or `.jpg`, optional; about 384×384) |
-| `iconTint` | When `true`, the icon (`.png`) is recolored to the theme's "Icon color" (optional; DisplayDeck 1.6.1 or later (its release date is not decided yet; current versions keep the original colors); suits a rounded colored plate with a white symbol) |
+| `iconTint` | When `true`, the icon (`.png`) is recolored to the theme's "Icon color" (optional; DisplayDeck 1.7 or later (its release date is not decided yet; current versions keep the original colors); suits a rounded colored plate with a white symbol) |
 | `hosts` | Hosts it talks to (shown when approving; `[]` if none) |
 | `settings` | Up to 3 fields: `key`, `label`, `label_ja`, `default` |
 | Weather only | `intervalMinutes` (15–360), `credit`, `credit_ja`, `creditUrl` (https), `creditShort` (short credit shown next to the weather) |

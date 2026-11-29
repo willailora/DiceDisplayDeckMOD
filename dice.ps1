@@ -1,6 +1,7 @@
 ﻿# DisplayDeck MOD: Dice (https://github.com/willailora/DiceDisplayDeckMOD). MIT License.
 # Rolls the dice set on the tile (1D100, 2D20, 3D6+2 ...) and prints one JSON object:
 #   { "text": "<total>", "sub": "<notation and each roll>", "error": null }
+#   For 1D6 it also adds "icon": "dice-<face>.png" (DisplayDeck 1.7 or later shows that face as the tile icon).
 # No network, no files written.
 $ErrorActionPreference = 'Stop'
 
@@ -72,4 +73,7 @@ if (($count -eq 1 -and $bonus -eq 0) -or $count -gt 6) {
     if ($bonus -gt 0) { $sub += ' (+' + $bonus + ')' } elseif ($bonus -lt 0) { $sub += ' (' + $bonus + ')' }
 }
 
-Out-Json @{ text = [string]$total; sub = $sub; error = $null }
+$result = @{ text = [string]$total; sub = $sub; error = $null }
+# DisplayDeck 1.7 or later: for a single six-sided die, show the face that came up as the tile icon (older versions ignore "icon").
+if ($count -eq 1 -and $faces -eq 6 -and $bonus -eq 0) { $result.icon = 'dice-' + [string]$total + '.png' }
+Out-Json $result
