@@ -15,6 +15,7 @@ DisplayDeck の **MOD（別に配る追加の機能）** です。タイルを�
 - 出目を1つずつ出すのは、ダイスが 2〜6 個のときと、1 個で足す・引く数があるときです（1D100 のように 1 個だけのときと、7 個からは、合計と書き方だけ）。
 - 乱数は Windows の暗号用の乱数で、出目にかたよりが出ないように振っています。
 - 通信はしません。ファイルも書きません。
+- DisplayDeck 1.7 以降で、ペットがダイス式と出目の合計を吹き出しで話します（`say`）。
 
 ### 入れ方
 1. このリポジトリをダウンロードします（Code → Download ZIP）。
@@ -93,6 +94,7 @@ A **MOD (a separately distributed add-on)** for DisplayDeck. Press the tile to r
 - Each roll is listed for 2–6 dice, or for one die with a bonus/penalty (for a single plain die such as 1D100, and from 7 dice, just the total and the notation).
 - Rolls use Windows' cryptographic random generator, without bias.
 - No network access, no files written.
+- In DisplayDeck 1.7 or later, the pet says the dice formula and roll total in a speech bubble (`say`).
 
 ### Install
 1. Download this repository (Code → Download ZIP).

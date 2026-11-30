@@ -3,7 +3,7 @@
   "kind": "tile",
   "name": "Dice",
   "name_ja": "ダイス",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "command": "dice.ps1",
   "icon": "dice-5.png",
   "iconTint": true,
